@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { 
   obtener_fecha_actual, 
   generar_id_unico, 
@@ -6,8 +6,15 @@ import {
 } from '../utils/helpers'
 
 export const useGestionNotas = () => {
-  const [lista_notas, establecer_lista_notas] = useState([])
+  const [lista_notas, establecer_lista_notas] = useState(() => {
+    const notas_guardadas = localStorage.getItem('notas')
+    return notas_guardadas ? JSON.parse(notas_guardadas) : []
+  })
   const [contenido_nueva_nota, establecer_contenido_nueva_nota] = useState('')
+
+  useEffect(() => {
+    localStorage.setItem('notas', JSON.stringify(lista_notas))
+  }, [lista_notas])
 
   const agregar_nota = () => {
     if (!validar_contenido_nota(contenido_nueva_nota)) {
