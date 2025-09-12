@@ -1,0 +1,58 @@
+.contenedor-lista {
+  margin-top: 16px;
+}
+
+.titulo-lista {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 24px;
+  font-weight: 600;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 12px;
+}
+
+.lista-notas {
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.lista-notas::-webkit-scrollbar {
+  width: 6px;
+}
+
+.lista-notas::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.lista-notas::-webkit-scrollbar-thumb {
+  background: #bdc3c7;
+  border-radius: 3px;
+}
+
+.lista-notas::-webkit-scrollbar-thumb:hover {
+  background: #95a5a6;
+}
+
+.lista-vacia {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 2px dashed #dee2e6;
+  margin-top: 16px;
+}
+
+.mensaje-vacio {
+  font-size: 20px;
+  color: #7f8c8d;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.submensaje-vacio {
+  font-size: 14px;
+  color: #95a5a6;
+  margin: 0;
+}

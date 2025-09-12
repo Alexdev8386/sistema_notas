@@ -1,0 +1,75 @@
+.formulario-nota {
+  margin-bottom: 32px;
+  padding: 28px;
+  background: #f8f9fa;
+  border-radius: 16px;
+  border: 1px solid #e9ecef;
+}
+
+.contenedor-textarea {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.textarea-nota {
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  border: 2px solid #dee2e6;
+  border-radius: 12px;
+  font-size: 18px;
+  font-family: inherit;
+  line-height: 1.5;
+  resize: vertical;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.textarea-nota:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.textarea-nota::placeholder {
+  color: #6c757d;
+}
+
+.contador-caracteres {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 12px;
+  color: #6c757d;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.boton-agregar {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.boton-agregar:hover:not(.deshabilitado) {
+  background: #229954;
+  transform: translateY(-1px);
+}
+
+.boton-agregar:active:not(.deshabilitado) {
+  transform: translateY(0);
+}
+
+.boton-agregar.deshabilitado {
+  background: #95a5a6;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
